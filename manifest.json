@@ -1,0 +1,19 @@
+{
+  "name": "Sudoku Game",
+  "short_name": "Sudoku",
+  "description": "A clean browser Sudoku game with Easy, Medium, and Hard modes, keyboard support, timer, and offline play.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23667eea'/%3E%3Crect x='28' y='28' width='136' height='136' rx='16' fill='%23ffffff'/%3E%3Cpath d='M73 28v136M119 28v136M28 73h136M28 119h136' stroke='%23667eea' stroke-width='6'/%3E%3Ctext x='50' y='62' font-family='Arial, sans-serif' font-size='26' font-weight='bold' fill='%23333'%3E5%3C/text%3E%3Ctext x='96' y='108' font-family='Arial, sans-serif' font-size='26' font-weight='bold' fill='%23764ba2'%3E9%3C/text%3E%3Ctext x='134' y='150' font-family='Arial, sans-serif' font-size='26' font-weight='bold' fill='%23667eea'%3E1%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
